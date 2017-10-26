@@ -1,4 +1,4 @@
-Current api url: `http://api-timesgroup.netlify.com/api/`
+Current API url: `http://api-timesgroup.netlify.com/api/`
 
 Residential Projects: `residential-projects.json, residential-projects/{{slug}}.json`
 
