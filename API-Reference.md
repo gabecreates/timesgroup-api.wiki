@@ -1,11 +1,13 @@
-Residential Projects: `api/residential-projects.json, api/residential-projects/{{slug}}.json`
+Current api url: `http://api-timesgroup.netlify.com/api/`
 
-Commercial Projects: `api/commercial-projects.json, api/commercial-projects/{{slug}}.json`
+Residential Projects: `residential-projects.json, residential-projects/{{slug}}.json`
 
-Sales Centres: `api/sales-centres.json, api/sales-centres/{{slug}}.json`
+Commercial Projects: `commercial-projects.json, commercial-projects/{{slug}}.json`
 
-Home Page: `api/pages/home.json`
+Sales Centres: `sales-centres.json, sales-centres/{{slug}}.json`
 
-About Page: `api/pages/about.json`
+Home Page: `pages/home.json`
+
+About Page: `pages/about.json`
 
 
